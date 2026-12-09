@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap");
+
 html.retrotube-active {
   color-scheme: dark;
   --rt-bg: #090909;
@@ -11,7 +13,7 @@ html.retrotube-active {
   --rt-dim: #707070;
   --rt-white: #fff;
   --rt-black: #000;
-  --rt-font: "Courier New", "Liberation Mono", monospace;
+  --rt-font: "Silkscreen", "Courier New", monospace;
   --rt-radius: 2px;
 }
 
@@ -33,7 +35,16 @@ html.retrotube-active :is(
   #channel-name,
   #owner-name,
   #text,
-  #label
+  #label,
+  #title,
+  #description,
+  #content-text,
+  #byline,
+  #metadata-line,
+  #video-title-link,
+  #formatted-snippet-text,
+  #message,
+  #placeholder-area
 ) {
   font-family: var(--rt-font) !important;
 }
@@ -43,7 +54,12 @@ html.retrotube-active :is(
   button,
   textarea,
   tp-yt-paper-button,
-  yt-button-shape
+  yt-button-shape,
+  tp-yt-paper-tab,
+  tp-yt-paper-input,
+  ytd-guide-entry-renderer,
+  ytd-menu-service-item-renderer,
+  ytd-menu-navigation-item-renderer
 ) {
   font-family: var(--rt-font) !important;
 }
