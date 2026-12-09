@@ -10,9 +10,49 @@ html.retrotube-active #masthead-container {
   background: var(--rt-bg) !important;
 }
 
-html.retrotube-active #logo-icon,
+html.retrotube-active ytd-topbar-logo-renderer #logo-icon {
+  display: none !important;
+}
+
+html.retrotube-active ytd-topbar-logo-renderer #country-code {
+  display: none !important;
+}
+
+html.retrotube-active ytd-topbar-logo-renderer #logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  width: auto !important;
+  min-width: 0 !important;
+  color: var(--rt-white) !important;
+  text-decoration: none !important;
+}
+
+html.retrotube-active ytd-topbar-logo-renderer #logo::before {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  background: var(--rt-white);
+  box-shadow:
+    0 0 0 4px var(--rt-bg),
+    4px 0 0 4px var(--rt-white),
+    0 4px 0 4px var(--rt-white);
+  content: "";
+  image-rendering: pixelated;
+}
+
+html.retrotube-active ytd-topbar-logo-renderer #logo::after {
+  content: "RETROTUBE";
+  color: var(--rt-white);
+  font-family: var(--rt-font);
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  text-shadow: 2px 0 0 #555;
+}
+
 html.retrotube-active ytd-topbar-logo-renderer {
-  filter: grayscale(1);
+  filter: none !important;
 }
 
 html.retrotube-active #search-form {
