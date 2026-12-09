@@ -1,0 +1,104 @@
+/* Top navigation */
+html.retrotube-active ytd-masthead {
+  height: 60px !important;
+  background: var(--rt-bg) !important;
+  border-bottom: 1px solid var(--rt-border) !important;
+  box-shadow: none !important;
+}
+
+html.retrotube-active #masthead-container {
+  background: var(--rt-bg) !important;
+}
+
+html.retrotube-active #logo-icon,
+html.retrotube-active ytd-topbar-logo-renderer {
+  filter: grayscale(1);
+}
+
+html.retrotube-active #search-form {
+  min-height: 38px;
+  background: var(--rt-panel) !important;
+  border: 1px solid var(--rt-border-strong) !important;
+  border-radius: var(--rt-radius) !important;
+  box-shadow: none !important;
+}
+
+html.retrotube-active #search-input {
+  color: var(--rt-text) !important;
+  font-family: var(--rt-font) !important;
+}
+
+html.retrotube-active #search-icon-legacy {
+  background: var(--rt-panel-raised) !important;
+  border-left: 1px solid var(--rt-border) !important;
+  border-radius: 0 var(--rt-radius) var(--rt-radius) 0 !important;
+}
+
+html.retrotube-active #search-icon-legacy yt-icon {
+  color: var(--rt-text) !important;
+}
+
+/* Sidebar */
+html.retrotube-active #guide,
+html.retrotube-active ytd-mini-guide-renderer {
+  background: var(--rt-bg) !important;
+}
+
+html.retrotube-active ytd-guide-renderer #sections {
+  border-bottom: 1px solid var(--rt-border) !important;
+}
+
+html.retrotube-active ytd-guide-entry-renderer {
+  margin: 3px 8px !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--rt-radius) !important;
+}
+
+html.retrotube-active ytd-guide-entry-renderer:hover {
+  background: var(--rt-panel-hover) !important;
+  border-color: var(--rt-border) !important;
+}
+
+html.retrotube-active ytd-guide-entry-renderer[active] {
+  background: var(--rt-panel-raised) !important;
+  border-color: var(--rt-border-strong) !important;
+}
+
+html.retrotube-active #guide-icon,
+html.retrotube-active yt-icon {
+  color: var(--rt-text);
+}
+
+/* Category chips */
+html.retrotube-active #chips-wrapper,
+html.retrotube-active ytd-feed-filter-chip-bar-renderer {
+  background: var(--rt-bg) !important;
+}
+
+html.retrotube-active yt-chip-cloud-chip-renderer {
+  background: var(--rt-panel) !important;
+  color: var(--rt-text) !important;
+  border: 1px solid var(--rt-border) !important;
+  border-radius: var(--rt-radius) !important;
+}
+
+html.retrotube-active yt-chip-cloud-chip-renderer[selected] {
+  background: var(--rt-white) !important;
+  color: var(--rt-black) !important;
+  border-color: var(--rt-white) !important;
+}
+
+html.retrotube-active yt-chip-cloud-chip-renderer[selected] #text {
+  color: var(--rt-black) !important;
+}
+
+/* Buttons */
+html.retrotube-active yt-button-shape button,
+html.retrotube-active tp-yt-paper-button {
+  border-radius: var(--rt-radius) !important;
+}
+
+html.retrotube-active ytd-notification-topbar-button-renderer,
+html.retrotube-active #buttons ytd-button-renderer {
+  color: var(--rt-text) !important;
+}
