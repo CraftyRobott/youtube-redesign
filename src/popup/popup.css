@@ -1,6 +1,14 @@
+@font-face {
+  font-family: "RetroTube Pixel";
+  src: url("../content/styles/fonts/Silkscreen-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
-  font-family: "Courier New", "Liberation Mono", monospace;
+  font-family: "RetroTube Pixel", monospace;
   background: #090909;
   color: #f2f2f2;
 }

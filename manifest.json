@@ -7,9 +7,7 @@
     "storage"
   ],
   "host_permissions": [
-    "https://www.youtube.com/*",
-    "https://fonts.googleapis.com/*",
-    "https://fonts.gstatic.com/*"
+    "https://www.youtube.com/*"
   ],
   "content_scripts": [
     {

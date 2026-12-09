@@ -43,7 +43,7 @@ src/
 
 ## Privacy
 
-RetroTube runs on `https://www.youtube.com/*` and uses local extension storage to remember the enabled/disabled setting. It loads the open-source Silkscreen pixel font from Google Fonts (`fonts.googleapis.com` and `fonts.gstatic.com`) for the pixel typography. It does not read, collect, or transmit browsing data.
+RetroTube runs on `https://www.youtube.com/*` and uses local extension storage to remember the enabled/disabled setting. It bundles the open-source Silkscreen pixel font locally under the SIL Open Font License (see `src/content/styles/fonts/OFL.txt`), so the typography does not depend on an external font service. It does not read, collect, or transmit browsing data.
 
 ## License
 

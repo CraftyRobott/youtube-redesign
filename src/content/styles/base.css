@@ -1,4 +1,10 @@
-@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap");
+@font-face {
+  font-family: "RetroTube Pixel";
+  src: url("./fonts/Silkscreen-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 
 html.retrotube-active {
   color-scheme: dark;
@@ -13,7 +19,7 @@ html.retrotube-active {
   --rt-dim: #707070;
   --rt-white: #fff;
   --rt-black: #000;
-  --rt-font: "Silkscreen", "Courier New", monospace;
+  --rt-font: "RetroTube Pixel", monospace;
   --rt-radius: 2px;
 }
 
@@ -127,4 +133,11 @@ html.retrotube-active :is(a, button, input, textarea, [tabindex]):focus-visible 
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+
+/* Force the pixel typeface onto YouTube's light-DOM interface text. */
+html.retrotube-active body,
+html.retrotube-active body * {
+  font-family: var(--rt-font) !important;
 }
