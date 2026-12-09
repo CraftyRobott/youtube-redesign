@@ -65,3 +65,40 @@ html.retrotube-active .badge-style-type-live-now {
   border-radius: var(--rt-radius) !important;
   font-family: var(--rt-font) !important;
 }
+
+/* Responsive feed density. */
+@media (max-width: 1200px) {
+  html.retrotube-active ytd-rich-grid-renderer {
+    --ytd-rich-grid-items-per-row: 3;
+  }
+}
+
+@media (max-width: 760px) {
+  html.retrotube-active ytd-rich-grid-renderer {
+    --ytd-rich-grid-items-per-row: 2;
+  }
+
+  html.retrotube-active ytd-rich-grid-renderer #contents {
+    column-gap: 9px !important;
+    row-gap: 12px !important;
+  }
+
+  html.retrotube-active ytd-rich-item-renderer,
+  html.retrotube-active ytd-video-renderer,
+  html.retrotube-active ytd-grid-video-renderer {
+    padding: 5px !important;
+  }
+}
+
+@media (max-width: 420px) {
+  html.retrotube-active ytd-rich-grid-renderer {
+    --ytd-rich-grid-items-per-row: 1;
+  }
+}
+
+/* Make keyboard navigation through video cards as visible as pointer hover. */
+html.retrotube-active ytd-rich-item-renderer:focus-within,
+html.retrotube-active ytd-video-renderer:focus-within,
+html.retrotube-active ytd-grid-video-renderer:focus-within {
+  border-color: var(--rt-white) !important;
+}
