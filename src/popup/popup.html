@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RetroTube</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <div class="logo" aria-hidden="true">RT_</div>
+        <div class="brand">
+          <h1>RETROTUBE</h1>
+          <p>YOUTUBE INTERFACE MOD / 001</p>
+        </div>
+      </header>
+
+      <div class="rule"></div>
+
+      <section class="setting">
+        <div>
+          <span class="setting-title">MONOCHROME MODE</span>
+          <p class="setting-description">Apply the RetroTube interface</p>
+        </div>
+        <label class="switch" aria-label="Enable RetroTube">
+          <input id="enabled" type="checkbox">
+          <span class="switch-track"></span>
+        </label>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite">LOADING SETTINGS...</p>
+
+      <footer>
+        <span>BLACK / WHITE EDITION</span>
+        <span>V1.0.0</span>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
