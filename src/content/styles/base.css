@@ -1,0 +1,95 @@
+html.retrotube-active {
+  color-scheme: dark;
+  --rt-bg: #090909;
+  --rt-panel: #101010;
+  --rt-panel-raised: #171717;
+  --rt-panel-hover: #202020;
+  --rt-border: #383838;
+  --rt-border-strong: #666;
+  --rt-text: #f2f2f2;
+  --rt-muted: #999;
+  --rt-dim: #707070;
+  --rt-white: #fff;
+  --rt-black: #000;
+  --rt-font: "Courier New", "Liberation Mono", monospace;
+  --rt-radius: 2px;
+}
+
+html.retrotube-active body {
+  background: var(--rt-bg) !important;
+  color: var(--rt-text) !important;
+  font-family: var(--rt-font) !important;
+}
+
+html.retrotube-active,
+html.retrotube-active body,
+html.retrotube-active ytd-app {
+  scrollbar-color: #555 var(--rt-bg);
+}
+
+html.retrotube-active :is(
+  yt-formatted-string,
+  #video-title,
+  #channel-name,
+  #owner-name,
+  #text,
+  #label
+) {
+  font-family: var(--rt-font) !important;
+}
+
+html.retrotube-active :is(
+  input,
+  button,
+  textarea,
+  tp-yt-paper-button,
+  yt-button-shape
+) {
+  font-family: var(--rt-font) !important;
+}
+
+html.retrotube-active a {
+  color: inherit;
+}
+
+html.retrotube-active ::selection {
+  color: var(--rt-black);
+  background: var(--rt-white);
+}
+
+html.retrotube-active ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+html.retrotube-active ::-webkit-scrollbar-track {
+  background: var(--rt-bg);
+}
+
+html.retrotube-active ::-webkit-scrollbar-thumb {
+  background: #484848;
+  border: 2px solid var(--rt-bg);
+}
+
+html.retrotube-active :is(
+  ytd-app,
+  #content,
+  #page-manager,
+  ytd-browse,
+  ytd-search,
+  ytd-watch-flexy
+) {
+  background: var(--rt-bg) !important;
+}
+
+html.retrotube-active :is(
+  ytd-popup-container,
+  tp-yt-paper-dialog,
+  ytd-menu-popup-renderer,
+  ytd-multi-page-menu-renderer
+) {
+  color: var(--rt-text) !important;
+  background: var(--rt-panel) !important;
+  border: 1px solid var(--rt-border) !important;
+  border-radius: var(--rt-radius) !important;
+}
