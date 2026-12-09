@@ -1,0 +1,67 @@
+/* Video tiles become compact bordered library entries. */
+html.retrotube-active ytd-rich-item-renderer,
+html.retrotube-active ytd-video-renderer,
+html.retrotube-active ytd-grid-video-renderer,
+html.retrotube-active ytd-compact-video-renderer {
+  background: var(--rt-panel) !important;
+  border: 1px solid var(--rt-border) !important;
+  border-radius: var(--rt-radius) !important;
+  box-sizing: border-box;
+  padding: 7px !important;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+html.retrotube-active ytd-rich-item-renderer:hover,
+html.retrotube-active ytd-video-renderer:hover,
+html.retrotube-active ytd-grid-video-renderer:hover {
+  background: var(--rt-panel-raised) !important;
+  border-color: var(--rt-border-strong) !important;
+}
+
+html.retrotube-active ytd-thumbnail,
+html.retrotube-active ytd-thumbnail #thumbnail,
+html.retrotube-active ytd-thumbnail yt-image {
+  border-radius: var(--rt-radius) !important;
+  overflow: hidden;
+}
+
+html.retrotube-active ytd-thumbnail img {
+  border-radius: var(--rt-radius) !important;
+}
+
+html.retrotube-active #video-title,
+html.retrotube-active #video-title-link {
+  color: var(--rt-text) !important;
+  font-family: var(--rt-font) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  line-height: 1.55 !important;
+}
+
+html.retrotube-active #metadata-line,
+html.retrotube-active #channel-name,
+html.retrotube-active .inline-metadata-item,
+html.retrotube-active ytd-video-meta-block {
+  color: var(--rt-muted) !important;
+  font-family: var(--rt-font) !important;
+  font-size: 10px !important;
+}
+
+html.retrotube-active ytd-rich-grid-renderer {
+  --ytd-rich-grid-items-per-row: 4;
+}
+
+html.retrotube-active ytd-rich-grid-row {
+  margin-bottom: 18px !important;
+}
+
+html.retrotube-active ytd-rich-grid-renderer #contents {
+  column-gap: 14px !important;
+  row-gap: 18px !important;
+}
+
+html.retrotube-active ytd-badge-supported-renderer,
+html.retrotube-active .badge-style-type-live-now {
+  border-radius: var(--rt-radius) !important;
+  font-family: var(--rt-font) !important;
+}
