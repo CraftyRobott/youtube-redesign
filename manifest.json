@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "RetroTube",
+  "version": "1.0.0",
+  "description": "A monochrome, pixel-inspired redesign for YouTube.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["src/content/content.js"],
+      "css": [
+        "src/content/styles/base.css",
+        "src/content/styles/layout.css",
+        "src/content/styles/videos.css",
+        "src/content/styles/player.css",
+        "src/content/styles/pages.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "RetroTube",
+    "default_popup": "src/popup/popup.html"
+  }
+}
