@@ -3,12 +3,22 @@
   "name": "RetroTube",
   "version": "1.0.0",
   "description": "A monochrome, pixel-inspired redesign for YouTube.",
-  "permissions": ["storage"],
-  "host_permissions": ["https://www.youtube.com/*"],
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://fonts.googleapis.com/*",
+    "https://fonts.gstatic.com/*"
+  ],
   "content_scripts": [
     {
-      "matches": ["https://www.youtube.com/*"],
-      "js": ["src/content/content.js"],
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "src/content/content.js"
+      ],
       "css": [
         "src/content/styles/base.css",
         "src/content/styles/layout.css",
