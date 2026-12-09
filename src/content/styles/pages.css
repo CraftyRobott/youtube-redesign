@@ -1,0 +1,68 @@
+/* Watch page */
+html.retrotube-active ytd-watch-metadata,
+html.retrotube-active #above-the-fold,
+html.retrotube-active #below {
+  color: var(--rt-text) !important;
+}
+
+html.retrotube-active ytd-watch-metadata {
+  border-bottom: 1px solid var(--rt-border) !important;
+  padding-bottom: 14px !important;
+}
+
+html.retrotube-active #owner,
+html.retrotube-active #owner #channel-name {
+  color: var(--rt-text) !important;
+}
+
+/* Comments */
+html.retrotube-active ytd-comment-thread-renderer,
+html.retrotube-active ytd-comment-view-model {
+  background: transparent !important;
+}
+
+html.retrotube-active ytd-comment-view-model {
+  border-bottom: 1px solid var(--rt-border) !important;
+  padding: 12px 0 !important;
+}
+
+/* Channel tabs and shelves */
+html.retrotube-active tp-yt-paper-tabs,
+html.retrotube-active #tabs-container {
+  background: var(--rt-bg) !important;
+  border-bottom: 1px solid var(--rt-border) !important;
+}
+
+html.retrotube-active tp-yt-paper-tab {
+  color: var(--rt-muted) !important;
+  font-family: var(--rt-font) !important;
+}
+
+html.retrotube-active tp-yt-paper-tab.iron-selected {
+  color: var(--rt-white) !important;
+}
+
+html.retrotube-active ytd-rich-section-renderer,
+html.retrotube-active ytd-item-section-renderer {
+  border-color: var(--rt-border) !important;
+}
+
+/* Search and menus */
+html.retrotube-active ytd-search #contents {
+  background: var(--rt-bg) !important;
+}
+
+html.retrotube-active ytd-menu-service-item-renderer:hover,
+html.retrotube-active ytd-menu-navigation-item-renderer:hover {
+  background: var(--rt-panel-hover) !important;
+}
+
+/* Reduce the rounded, pill-heavy look without changing controls' behavior. */
+html.retrotube-active :is(
+  ytd-button-renderer,
+  yt-button-shape,
+  ytd-toggle-button-renderer,
+  ytd-subscribe-button-renderer
+) {
+  --yt-spec-button-chip-background: var(--rt-panel-raised);
+}
