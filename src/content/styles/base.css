@@ -93,3 +93,22 @@ html.retrotube-active :is(
   border: 1px solid var(--rt-border) !important;
   border-radius: var(--rt-radius) !important;
 }
+
+/* Crisp, keyboard-visible focus states. */
+html.retrotube-active :is(a, button, input, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--rt-white) !important;
+  outline-offset: 3px !important;
+  border-radius: 0 !important;
+}
+
+/* Keep the interface readable when the operating system requests less motion. */
+@media (prefers-reduced-motion: reduce) {
+  html.retrotube-active *,
+  html.retrotube-active *::before,
+  html.retrotube-active *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
