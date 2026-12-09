@@ -1,0 +1,42 @@
+/* Keep the native YouTube player functional; restyle its chrome only. */
+html.retrotube-active ytd-player {
+  background: var(--rt-black) !important;
+  border: 1px solid var(--rt-border) !important;
+  border-radius: var(--rt-radius) !important;
+  overflow: hidden;
+}
+
+html.retrotube-active .ytp-chrome-bottom {
+  background: linear-gradient(transparent, rgba(0, 0, 0, .94)) !important;
+}
+
+html.retrotube-active .ytp-progress-bar-container {
+  height: 5px !important;
+}
+
+html.retrotube-active .ytp-play-progress,
+html.retrotube-active .ytp-scrubber-button {
+  background: var(--rt-white) !important;
+}
+
+html.retrotube-active .ytp-load-progress {
+  background: #555 !important;
+}
+
+html.retrotube-active .ytp-button,
+html.retrotube-active .ytp-time-display,
+html.retrotube-active .ytp-menuitem {
+  color: var(--rt-white) !important;
+  font-family: var(--rt-font) !important;
+}
+
+html.retrotube-active .ytp-popup,
+html.retrotube-active .ytp-settings-menu {
+  background: var(--rt-panel) !important;
+  border: 1px solid var(--rt-border) !important;
+  border-radius: var(--rt-radius) !important;
+}
+
+html.retrotube-active .ytp-menuitem:hover {
+  background: var(--rt-panel-hover) !important;
+}
